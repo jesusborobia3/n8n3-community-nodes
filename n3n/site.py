@@ -1,4 +1,5 @@
 """Build the page, the feed and a copy of the data: python3 -m n3n.site data site"""
+import csv
 import html
 import json
 import pathlib
@@ -93,12 +94,28 @@ def feed(events):
             + "".join(items) + "</channel></rss>\n")
 
 
+def write_packages(path, packages, verified):
+    def cell(value):
+        # Quoting a CSV field alone does not prevent formula evaluation.
+        return "'" + value if value.lstrip().startswith(("=", "+", "-", "@")) else value
+
+    with path.open("w", encoding="utf-8", newline="") as stream:
+        writer = csv.writer(stream)
+        writer.writerow(["name", "npm_version", "verified_version", "status", "weekly_downloads"])
+        for pkg in packages:
+            latest = verified.get(pkg["name"], {}).get("latest", "")
+            writer.writerow([cell(pkg["name"]), cell(pkg["version"]), cell(latest),
+                             LABEL[status(pkg, verified)], pkg["weekly"]])
+
+
 def build(data, site):
     data, site = pathlib.Path(data), pathlib.Path(site)
     load = lambda n: json.loads((data / n).read_text())
     verified = load("verified.json")
     site.mkdir(parents=True, exist_ok=True)
-    (site / "index.html").write_text(page(verified, load("popular.json"), load("probe.json")))
+    popular = load("popular.json")
+    write_packages(site / "packages.csv", popular["packages"], verified["packages"])
+    (site / "index.html").write_text(page(verified, popular, load("probe.json")))
     (site / "feed.xml").write_text(feed(load("events.json")))
     shutil.copy(HERE / "check.js", site / "check.js")
     slim = {n: {"latest": e["latest"], "versions": e["versions"]} for n, e in verified["packages"].items()}

@@ -1,3 +1,4 @@
+import csv
 import json
 import pathlib
 import tempfile
@@ -94,6 +95,25 @@ class Site(unittest.TestCase):
             text = pathlib.Path(tmp, "site/index.html").read_text()
             self.assertNotRegex(text, r"\{\{(ROWS|URL|REPO|FINDINGS|NEW)\}\}")
             self.assertIn("n8n-nodes-evolution-api", text)
+            self.assertIn('href="packages.csv"', text)
+            with pathlib.Path(tmp, "site/packages.csv").open(encoding="utf-8", newline="") as stream:
+                rows = list(csv.DictReader(stream))
+            popular = json.loads((data / "popular.json").read_text())["packages"]
+            self.assertEqual(len(rows), len(popular))
+            self.assertEqual(rows[0]["weekly_downloads"], str(popular[0]["weekly"]))
+
+    def test_package_csv_escapes_formulas_and_preserves_columns(self):
+        packages = [{"name": "@scope/node", "version": "+1", "weekly": 1200},
+                    {"name": "=x,y", "version": "1", "weekly": 0}]
+        verified = {"@scope/node": {"versions": ["-2"], "latest": "-2"}}
+        with tempfile.TemporaryDirectory() as tmp:
+            path = pathlib.Path(tmp, "packages.csv")
+            site.write_packages(path, packages, verified)
+            with path.open(encoding="utf-8", newline="") as stream:
+                header, scoped, unknown = csv.reader(stream)
+        self.assertEqual(header, ["name", "npm_version", "verified_version", "status", "weekly_downloads"])
+        self.assertEqual(scoped, ["'@scope/node", "'+1", "'-2", site.LABEL["other"], "1200"])
+        self.assertEqual(unknown, ["'=x,y", "1", "", site.LABEL["no"], "0"])
 
     def test_escapes_descriptions(self):
         pkg = {"name": "n8n-nodes-x", "version": "1.0.0", "weekly": 1, "description": "<script>x {{ROWS}}"}
