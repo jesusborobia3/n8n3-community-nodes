@@ -14,9 +14,11 @@ textarea{width:100%;box-sizing:border-box;min-height:9rem;font:14px/1.4 ui-monos
 button,input,select{font:inherit;padding:.4rem .7rem}
 pre{overflow:auto;padding:.6rem;border:1px solid var(--line)}code{font-size:.92em}
 table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:.45rem .5rem;border-bottom:1px solid var(--line);vertical-align:top}
-td{overflow-wrap:anywhere}.n{text-align:right;white-space:nowrap}.d{font-size:.85rem;opacity:.75}
+td,b,code{overflow-wrap:anywhere}.n{text-align:right;white-space:nowrap}.d{font-size:.85rem;opacity:.75}
 .no,.unverified{color:var(--bad)}.other,.other-version,.unknown-version{color:var(--warn)}.verified{color:var(--good)}
 .scroll{overflow-x:auto}.bar{display:flex;gap:.5rem;flex-wrap:wrap;margin:.8rem 0}
+/* phones: one card per row instead of a table wider than the screen */
+@media (max-width:700px){thead{display:none}table,tbody,tr,td{display:block}tr[hidden]{display:none}tr{border-bottom:1px solid #8886;padding:.6em 0}td,td.n,td.num{border:0;padding:.1em 0;text-align:left;overflow-wrap:anywhere}td:empty{display:none}td:nth-child(2):not(:empty)::before{content:"On npm: ";font-size:85%;opacity:.7}td:nth-child(3):not(:empty)::before{content:"Verified version: ";font-size:85%;opacity:.7}td:nth-child(5):not(:empty)::before{content:"Downloads / week: ";font-size:85%;opacity:.7}}
 </style></head><body>
 <h1>n8n 3: are your community nodes verified?</h1>
 <p>n8n 3 turns unverified community nodes off by default. The migration report warns about the setting but doesn't name the packages. Paste yours here to see which ones are affected.</p>
