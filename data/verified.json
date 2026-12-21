@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-21",
  "source": "https://api.n8n.io/api/community-nodes",
  "packages": {
   "@12happy/n8n-nodes-12happy": {
@@ -70,6 +70,16 @@
    "official": true,
    "nodes": [
     "Agent700 Agent"
+   ]
+  },
+  "@abstractapi/n8n-nodes-abstractapi": {
+   "latest": "0.1.1",
+   "versions": [
+    "0.1.1"
+   ],
+   "official": true,
+   "nodes": [
+    "Abstract API"
    ]
   },
   "@acedatacloud/n8n-nodes-happyhorse": {
@@ -280,6 +290,17 @@
     "Algolia"
    ]
   },
+  "@alion-io/n8n-nodes-alion": {
+   "latest": "0.3.0",
+   "versions": [
+    "0.3.0"
+   ],
+   "official": true,
+   "nodes": [
+    "Alion",
+    "Alion Trigger"
+   ]
+  },
   "@alipeople/n8n-nodes-sendon": {
    "latest": "0.1.7",
    "versions": [
@@ -465,11 +486,12 @@
    ]
   },
   "@apergrex/n8n-nodes-franklab": {
-   "latest": "0.8.4",
+   "latest": "0.10.0",
    "versions": [
     "0.5.1",
     "0.6.0",
-    "0.8.4"
+    "0.8.4",
+    "0.10.0"
    ],
    "official": false,
    "nodes": [
@@ -488,7 +510,7 @@
    ]
   },
   "@apify/n8n-nodes-apify": {
-   "latest": "0.9.1",
+   "latest": "0.10.2",
    "versions": [
     "0.4.6",
     "0.5.1",
@@ -502,7 +524,8 @@
     "0.6.10",
     "0.8.1",
     "0.9.0",
-    "0.9.1"
+    "0.9.1",
+    "0.10.2"
    ],
    "official": true,
    "nodes": [
@@ -531,13 +554,14 @@
    ]
   },
   "@approx-tech/n8n-nodes-approx": {
-   "latest": "0.14.0",
+   "latest": "0.16.0",
    "versions": [
     "0.5.1",
     "0.8.1",
     "0.11.0",
     "0.13.1",
-    "0.14.0"
+    "0.14.0",
+    "0.16.0"
    ],
    "official": true,
    "nodes": [
@@ -1537,7 +1561,7 @@
    ]
   },
   "@crono-one/n8n-nodes-crono-public-api": {
-   "latest": "1.8.1",
+   "latest": "1.9.0",
    "versions": [
     "1.0.0",
     "1.2.0",
@@ -1545,7 +1569,8 @@
     "1.4.2",
     "1.5.0",
     "1.6.1",
-    "1.8.1"
+    "1.8.1",
+    "1.9.0"
    ],
    "official": true,
    "nodes": [
@@ -2130,6 +2155,17 @@
     "EmailFig Trigger"
    ]
   },
+  "@emailit/n8n-nodes-emailit": {
+   "latest": "2.0.1",
+   "versions": [
+    "2.0.1"
+   ],
+   "official": true,
+   "nodes": [
+    "Emailit",
+    "Emailit Trigger"
+   ]
+  },
   "@emailverifier/n8n-nodes-emailverifier": {
    "latest": "0.2.0",
    "versions": [
@@ -2455,11 +2491,12 @@
    ]
   },
   "@forestnpm/n8n-nodes-forest": {
-   "latest": "1.1.0",
+   "latest": "1.3.1",
    "versions": [
     "1.0.11",
     "1.0.12",
-    "1.1.0"
+    "1.1.0",
+    "1.3.1"
    ],
    "official": true,
    "nodes": [
@@ -2817,6 +2854,16 @@
    "nodes": [
     "GREEN-API Trigger",
     "GREEN-API for WhatsApp"
+   ]
+  },
+  "@gridpin/n8n-nodes-gridpin": {
+   "latest": "0.1.1",
+   "versions": [
+    "0.1.1"
+   ],
+   "official": true,
+   "nodes": [
+    "GridPin"
    ]
   },
   "@hallopetra/n8n-nodes-hallopetra": {
@@ -4363,9 +4410,10 @@
    ]
   },
   "@paperoffice-ai/n8n-nodes-paperoffice": {
-   "latest": "0.1.2",
+   "latest": "0.3.3",
    "versions": [
-    "0.1.2"
+    "0.1.2",
+    "0.3.3"
    ],
    "official": true,
    "nodes": [
@@ -4529,9 +4577,10 @@
    ]
   },
   "@phoneflow/n8n-nodes-phoneflow": {
-   "latest": "0.1.2",
+   "latest": "0.1.3",
    "versions": [
-    "0.1.2"
+    "0.1.2",
+    "0.1.3"
    ],
    "official": true,
    "nodes": [
@@ -5023,10 +5072,11 @@
    ]
   },
   "@rendobar/n8n-nodes-rendobar": {
-   "latest": "0.6.1",
+   "latest": "0.6.2",
    "versions": [
     "0.5.2",
-    "0.6.1"
+    "0.6.1",
+    "0.6.2"
    ],
    "official": true,
    "nodes": [
@@ -5683,9 +5733,10 @@
    ]
   },
   "@social-media-scheduler/n8n-nodes-social-media-scheduler": {
-   "latest": "0.2.2",
+   "latest": "0.2.3",
    "versions": [
-    "0.2.2"
+    "0.2.2",
+    "0.2.3"
    ],
    "official": false,
    "nodes": [
@@ -5939,11 +5990,12 @@
    ]
   },
   "@synergyconsulting/n8n-nodes-synergy-management-gateway": {
-   "latest": "2.2.0",
+   "latest": "2.3.0",
    "versions": [
     "2.0.6",
     "2.1.0",
-    "2.2.0"
+    "2.2.0",
+    "2.3.0"
    ],
    "official": true,
    "nodes": [
@@ -6390,7 +6442,7 @@
    ]
   },
   "@vectotaxsoftwaregmbh/n8n-nodes-taxmetall": {
-   "latest": "1.32.0",
+   "latest": "1.32.2",
    "versions": [
     "1.7.0",
     "1.7.2",
@@ -6409,7 +6461,8 @@
     "1.27.1",
     "1.28.1",
     "1.29.0",
-    "1.32.0"
+    "1.32.0",
+    "1.32.2"
    ],
    "official": true,
    "nodes": [
@@ -6709,11 +6762,12 @@
    ]
   },
   "@wiro-ai/n8n-nodes-wiro": {
-   "latest": "1.0.4",
+   "latest": "1.0.7",
    "versions": [
     "1.0.2",
     "1.0.3",
-    "1.0.4"
+    "1.0.4",
+    "1.0.7"
    ],
    "official": true,
    "nodes": [
@@ -7130,7 +7184,7 @@
    ]
   },
   "n8n-nodes-adaptlypost": {
-   "latest": "0.35.1",
+   "latest": "0.41.0",
    "versions": [
     "0.15.0",
     "0.18.1",
@@ -7140,7 +7194,8 @@
     "0.28.0",
     "0.30.0",
     "0.31.0",
-    "0.35.1"
+    "0.35.1",
+    "0.41.0"
    ],
    "official": true,
    "nodes": [
@@ -7577,9 +7632,10 @@
    ]
   },
   "n8n-nodes-ampost": {
-   "latest": "0.2.0",
+   "latest": "0.2.1",
    "versions": [
-    "0.2.0"
+    "0.2.0",
+    "0.2.1"
    ],
    "official": true,
    "nodes": [
@@ -7775,7 +7831,7 @@
    ]
   },
   "n8n-nodes-apidirect": {
-   "latest": "0.9.4",
+   "latest": "0.9.5",
    "versions": [
     "0.1.3",
     "0.2.0",
@@ -7787,7 +7843,8 @@
     "0.7.0",
     "0.8.0",
     "0.9.2",
-    "0.9.4"
+    "0.9.4",
+    "0.9.5"
    ],
    "official": true,
    "nodes": [
@@ -8158,9 +8215,10 @@
    ]
   },
   "n8n-nodes-autoposterai": {
-   "latest": "0.1.2",
+   "latest": "0.2.0",
    "versions": [
-    "0.1.2"
+    "0.1.2",
+    "0.2.0"
    ],
    "official": true,
    "nodes": [
@@ -8276,6 +8334,16 @@
    "nodes": [
     "Ballast",
     "Ballast Trigger"
+   ]
+  },
+  "n8n-nodes-balticfirms": {
+   "latest": "0.1.1",
+   "versions": [
+    "0.1.1"
+   ],
+   "official": true,
+   "nodes": [
+    "Baltic Firms"
    ]
   },
   "n8n-nodes-banger": {
@@ -8693,11 +8761,12 @@
    ]
   },
   "n8n-nodes-boscolabs": {
-   "latest": "0.2.0",
+   "latest": "0.2.1",
    "versions": [
     "0.1.1",
     "0.1.2",
-    "0.2.0"
+    "0.2.0",
+    "0.2.1"
    ],
    "official": true,
    "nodes": [
@@ -9031,10 +9100,11 @@
    ]
   },
   "n8n-nodes-byteplus": {
-   "latest": "0.2.1",
+   "latest": "0.3.2",
    "versions": [
     "0.2.0",
-    "0.2.1"
+    "0.2.1",
+    "0.3.2"
    ],
    "official": true,
    "nodes": [
@@ -9533,6 +9603,16 @@
     "Citypicked Trigger"
    ]
   },
+  "n8n-nodes-civicdataforge-rental-permits": {
+   "latest": "1.0.1",
+   "versions": [
+    "1.0.1"
+   ],
+   "official": false,
+   "nodes": [
+    "CivicDataForge Rental Permits"
+   ]
+  },
   "n8n-nodes-ckan": {
    "latest": "1.3.1",
    "versions": [
@@ -9664,13 +9744,14 @@
    ]
   },
   "n8n-nodes-cloro": {
-   "latest": "0.8.2",
+   "latest": "0.9.0",
    "versions": [
     "0.1.13",
     "0.2.1",
     "0.2.2",
     "0.8.0",
-    "0.8.2"
+    "0.8.2",
+    "0.9.0"
    ],
    "official": true,
    "nodes": [
@@ -9947,10 +10028,11 @@
    ]
   },
   "n8n-nodes-cord": {
-   "latest": "1.7.0",
+   "latest": "1.8.0",
    "versions": [
     "1.5.1",
-    "1.7.0"
+    "1.7.0",
+    "1.8.0"
    ],
    "official": false,
    "nodes": [
@@ -11151,9 +11233,10 @@
    ]
   },
   "n8n-nodes-econodata": {
-   "latest": "1.2.0",
+   "latest": "1.2.1",
    "versions": [
-    "1.2.0"
+    "1.2.0",
+    "1.2.1"
    ],
    "official": true,
    "nodes": [
@@ -11467,6 +11550,17 @@
     "eSignly"
    ]
   },
+  "n8n-nodes-euredact": {
+   "latest": "0.1.5",
+   "versions": [
+    "0.1.4",
+    "0.1.5"
+   ],
+   "official": true,
+   "nodes": [
+    "euRedact"
+   ]
+  },
   "n8n-nodes-eurovalidate": {
    "latest": "0.1.1",
    "versions": [
@@ -11747,9 +11841,10 @@
    ]
   },
   "n8n-nodes-fetchsandbox": {
-   "latest": "0.1.3",
+   "latest": "0.1.6",
    "versions": [
-    "0.1.3"
+    "0.1.3",
+    "0.1.6"
    ],
    "official": true,
    "nodes": [
@@ -11945,7 +12040,7 @@
    ]
   },
   "n8n-nodes-fiwano": {
-   "latest": "1.12.2",
+   "latest": "1.13.0",
    "versions": [
     "0.2.3",
     "0.2.4",
@@ -11965,7 +12060,8 @@
     "1.9.1",
     "1.10.0",
     "1.11.1",
-    "1.12.2"
+    "1.12.2",
+    "1.13.0"
    ],
    "official": true,
    "nodes": [
@@ -12202,9 +12298,10 @@
    ]
   },
   "n8n-nodes-folderit": {
-   "latest": "0.4.0",
+   "latest": "0.6.0",
    "versions": [
-    "0.4.0"
+    "0.4.0",
+    "0.6.0"
    ],
    "official": true,
    "nodes": [
@@ -12658,9 +12755,10 @@
    ]
   },
   "n8n-nodes-glim-ai": {
-   "latest": "0.1.0",
+   "latest": "0.1.1",
    "versions": [
-    "0.1.0"
+    "0.1.0",
+    "0.1.1"
    ],
    "official": true,
    "nodes": [
@@ -12668,9 +12766,10 @@
    ]
   },
   "n8n-nodes-globaldatabase": {
-   "latest": "0.2.1",
+   "latest": "0.2.2",
    "versions": [
-    "0.2.1"
+    "0.2.1",
+    "0.2.2"
    ],
    "official": true,
    "nodes": [
@@ -13079,11 +13178,12 @@
    ]
   },
   "n8n-nodes-hermoso": {
-   "latest": "0.3.0",
+   "latest": "0.3.1",
    "versions": [
     "0.1.3",
     "0.2.0",
-    "0.3.0"
+    "0.3.0",
+    "0.3.1"
    ],
    "official": true,
    "nodes": [
@@ -13716,11 +13816,22 @@
     "interven.io"
    ]
   },
+  "n8n-nodes-intesta": {
+   "latest": "0.1.4",
+   "versions": [
+    "0.1.4"
+   ],
+   "official": true,
+   "nodes": [
+    "Intesta"
+   ]
+  },
   "n8n-nodes-invezgo": {
-   "latest": "0.3.0",
+   "latest": "0.4.0",
    "versions": [
     "0.2.1",
-    "0.3.0"
+    "0.3.0",
+    "0.4.0"
    ],
    "official": true,
    "nodes": [
@@ -14009,9 +14120,10 @@
    ]
   },
   "n8n-nodes-json2video": {
-   "latest": "1.0.1",
+   "latest": "1.1.0",
    "versions": [
-    "1.0.1"
+    "1.0.1",
+    "1.1.0"
    ],
    "official": true,
    "nodes": [
@@ -15039,10 +15151,11 @@
    ]
   },
   "n8n-nodes-loopyah": {
-   "latest": "0.2.0",
+   "latest": "0.2.1",
    "versions": [
     "0.1.3",
-    "0.2.0"
+    "0.2.0",
+    "0.2.1"
    ],
    "official": true,
    "nodes": [
@@ -15245,10 +15358,11 @@
    ]
   },
   "n8n-nodes-mailprobe": {
-   "latest": "1.0.3",
+   "latest": "1.0.4",
    "versions": [
     "1.0.2",
-    "1.0.3"
+    "1.0.3",
+    "1.0.4"
    ],
    "official": true,
    "nodes": [
@@ -15428,9 +15542,10 @@
    ]
   },
   "n8n-nodes-maxaeo": {
-   "latest": "0.1.1",
+   "latest": "0.1.2",
    "versions": [
-    "0.1.1"
+    "0.1.1",
+    "0.1.2"
    ],
    "official": true,
    "nodes": [
@@ -15686,9 +15801,10 @@
    ]
   },
   "n8n-nodes-midiacode": {
-   "latest": "0.1.0",
+   "latest": "0.2.3",
    "versions": [
-    "0.1.0"
+    "0.1.0",
+    "0.2.3"
    ],
    "official": true,
    "nodes": [
@@ -17072,9 +17188,10 @@
    ]
   },
   "n8n-nodes-pageops": {
-   "latest": "0.2.13",
+   "latest": "1.0.0",
    "versions": [
-    "0.2.13"
+    "0.2.13",
+    "1.0.0"
    ],
    "official": true,
    "nodes": [
@@ -17408,13 +17525,14 @@
    ]
   },
   "n8n-nodes-pdfops": {
-   "latest": "0.6.0",
+   "latest": "0.8.1",
    "versions": [
     "0.1.1",
     "0.2.0",
     "0.2.1",
     "0.4.0",
-    "0.6.0"
+    "0.6.0",
+    "0.8.1"
    ],
    "official": true,
    "nodes": [
@@ -17562,9 +17680,10 @@
    ]
   },
   "n8n-nodes-peoplesearch": {
-   "latest": "0.1.2",
+   "latest": "0.2.3",
    "versions": [
-    "0.1.2"
+    "0.1.2",
+    "0.2.3"
    ],
    "official": true,
    "nodes": [
@@ -17713,11 +17832,12 @@
    ]
   },
   "n8n-nodes-pingwa": {
-   "latest": "0.1.8",
+   "latest": "0.1.9",
    "versions": [
     "0.1.6",
     "0.1.7",
-    "0.1.8"
+    "0.1.8",
+    "0.1.9"
    ],
    "official": false,
    "nodes": [
@@ -17849,14 +17969,15 @@
    ]
   },
   "n8n-nodes-planvortex": {
-   "latest": "0.1.8",
+   "latest": "0.1.9",
    "versions": [
     "0.1.2",
     "0.1.4",
     "0.1.5",
     "0.1.6",
     "0.1.7",
-    "0.1.8"
+    "0.1.8",
+    "0.1.9"
    ],
    "official": false,
    "nodes": [
@@ -18475,13 +18596,14 @@
    ]
   },
   "n8n-nodes-prometiam": {
-   "latest": "0.1.11",
+   "latest": "0.1.12",
    "versions": [
     "0.1.3",
     "0.1.4",
     "0.1.5",
     "0.1.10",
-    "0.1.11"
+    "0.1.11",
+    "0.1.12"
    ],
    "official": true,
    "nodes": [
@@ -18585,6 +18707,17 @@
     "Pulpo WMS Trigger"
    ]
   },
+  "n8n-nodes-pulsepost": {
+   "latest": "1.0.2",
+   "versions": [
+    "1.0.2"
+   ],
+   "official": true,
+   "nodes": [
+    "PulsePost",
+    "PulsePost Trigger"
+   ]
+  },
   "n8n-nodes-pushary": {
    "latest": "0.5.0",
    "versions": [
@@ -18666,6 +18799,17 @@
    "official": true,
    "nodes": [
     "Qdrant"
+   ]
+  },
+  "n8n-nodes-qoorbell": {
+   "latest": "0.1.2",
+   "versions": [
+    "0.1.2"
+   ],
+   "official": true,
+   "nodes": [
+    "Qoorbell",
+    "Qoorbell Trigger"
    ]
   },
   "n8n-nodes-qorami": {
@@ -19049,9 +19193,10 @@
    ]
   },
   "n8n-nodes-rechnungsrabe": {
-   "latest": "0.3.3",
+   "latest": "0.3.4",
    "versions": [
-    "0.3.3"
+    "0.3.3",
+    "0.3.4"
    ],
    "official": true,
    "nodes": [
@@ -19854,6 +19999,16 @@
     "ScrapeHero"
    ]
   },
+  "n8n-nodes-scrapeit": {
+   "latest": "0.1.2",
+   "versions": [
+    "0.1.2"
+   ],
+   "official": true,
+   "nodes": [
+    "ScrapeIt"
+   ]
+  },
   "n8n-nodes-scrapeless": {
    "latest": "0.5.4",
    "versions": [
@@ -20436,6 +20591,18 @@
    "nodes": [
     "Ship24",
     "Ship24 Trigger"
+   ]
+  },
+  "n8n-nodes-shipfluence": {
+   "latest": "0.1.3",
+   "versions": [
+    "0.1.1",
+    "0.1.3"
+   ],
+   "official": true,
+   "nodes": [
+    "ShipFluence",
+    "ShipFluence Trigger"
    ]
   },
   "n8n-nodes-shipstatic": {
@@ -21131,10 +21298,11 @@
    ]
   },
   "n8n-nodes-socialtap": {
-   "latest": "1.698.66",
+   "latest": "1.720.66",
    "versions": [
     "1.696.66",
-    "1.698.66"
+    "1.698.66",
+    "1.720.66"
    ],
    "official": true,
    "nodes": [
@@ -22364,9 +22532,10 @@
    ]
   },
   "n8n-nodes-thunderphone": {
-   "latest": "0.1.1",
+   "latest": "0.2.0",
    "versions": [
-    "0.1.1"
+    "0.1.1",
+    "0.2.0"
    ],
    "official": true,
    "nodes": [
@@ -23479,9 +23648,10 @@
    ]
   },
   "n8n-nodes-vk-community": {
-   "latest": "0.2.0",
+   "latest": "0.2.1",
    "versions": [
-    "0.2.0"
+    "0.2.0",
+    "0.2.1"
    ],
    "official": false,
    "nodes": [
@@ -23708,9 +23878,10 @@
    ]
   },
   "n8n-nodes-watchgoose": {
-   "latest": "0.1.0",
+   "latest": "0.1.1",
    "versions": [
-    "0.1.0"
+    "0.1.0",
+    "0.1.1"
    ],
    "official": true,
    "nodes": [
@@ -24024,6 +24195,17 @@
     "WhoisFreaks"
    ]
   },
+  "n8n-nodes-wildberries": {
+   "latest": "0.1.1",
+   "versions": [
+    "0.1.1"
+   ],
+   "official": false,
+   "nodes": [
+    "Wildberries",
+    "Wildberries Trigger"
+   ]
+  },
   "n8n-nodes-wildix": {
    "latest": "1.1.1",
    "versions": [
@@ -24120,9 +24302,10 @@
    ]
   },
   "n8n-nodes-working-days": {
-   "latest": "0.2.0",
+   "latest": "0.2.1",
    "versions": [
-    "0.2.0"
+    "0.2.0",
+    "0.2.1"
    ],
    "official": true,
    "nodes": [

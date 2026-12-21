@@ -1,5 +1,83 @@
 [
  {
+  "date": "2026-12-21",
+  "package": "@abstractapi/n8n-nodes-abstractapi",
+  "type": "verified",
+  "version": "0.1.1"
+ },
+ {
+  "date": "2026-12-21",
+  "package": "@alion-io/n8n-nodes-alion",
+  "type": "verified",
+  "version": "0.3.0"
+ },
+ {
+  "date": "2026-12-21",
+  "package": "@emailit/n8n-nodes-emailit",
+  "type": "verified",
+  "version": "2.0.1"
+ },
+ {
+  "date": "2026-12-21",
+  "package": "@gridpin/n8n-nodes-gridpin",
+  "type": "verified",
+  "version": "0.1.1"
+ },
+ {
+  "date": "2026-12-21",
+  "package": "n8n-nodes-balticfirms",
+  "type": "verified",
+  "version": "0.1.1"
+ },
+ {
+  "date": "2026-12-21",
+  "package": "n8n-nodes-civicdataforge-rental-permits",
+  "type": "verified",
+  "version": "1.0.1"
+ },
+ {
+  "date": "2026-12-21",
+  "package": "n8n-nodes-euredact",
+  "type": "verified",
+  "version": "0.1.5"
+ },
+ {
+  "date": "2026-12-21",
+  "package": "n8n-nodes-intesta",
+  "type": "verified",
+  "version": "0.1.4"
+ },
+ {
+  "date": "2026-12-21",
+  "package": "n8n-nodes-pulsepost",
+  "type": "verified",
+  "version": "1.0.2"
+ },
+ {
+  "date": "2026-12-21",
+  "package": "n8n-nodes-qoorbell",
+  "type": "verified",
+  "version": "0.1.2"
+ },
+ {
+  "date": "2026-12-21",
+  "package": "n8n-nodes-scrapeit",
+  "type": "verified",
+  "version": "0.1.2"
+ },
+ {
+  "date": "2026-12-21",
+  "package": "n8n-nodes-shipfluence",
+  "type": "verified",
+  "version": "0.1.3"
+ },
+ {
+  "date": "2026-12-21",
+  "package": "n8n-nodes-wildberries",
+  "type": "verified",
+  "version": "0.1.1"
+ },
+ {
   "date": "2026-12-17",
   "package": "@12happy/n8n-nodes-12happy",
   "type": "verified",
