@@ -48,11 +48,25 @@ td,b,code{overflow-wrap:anywhere}.n{text-align:right;white-space:nowrap}.d{font-
 <script>
 const $=(i)=>document.getElementById(i);let list;
 const cell=(tr,text,cls)=>{const td=document.createElement('td');td.textContent=text;if(cls)td.className=cls;tr.append(td)};
-const say={
- 'verified':()=>['Verified','Nothing to do.'],
- 'other-version':(r)=>['This version is not verified','n8n 3 won’t reinstall it. Latest verified version: '+r.latest+'.'],
- 'unknown-version':(r)=>['Verified in some versions','Add the version to check it. Latest verified: '+r.latest+'.'],
- 'unverified':(r)=>['Not verified','Set N8N_UNVERIFIED_PACKAGES_ENABLED=true or replace it.'+(r.same.length?' Verified package with the same name: '+r.same.join(', ')+'. Its nodes are separate, so workflows must be edited.':'')]};
+function copyButton(rows){
+ const bar=document.createElement('div'),button=document.createElement('button'),status=document.createElement('span');
+ bar.className='bar';button.type='button';button.textContent='Copy as Markdown';status.setAttribute('role','status');
+ const fallback=document.createElement('textarea');
+ fallback.readOnly=true;fallback.hidden=true;fallback.setAttribute('aria-label','Markdown results');
+ button.onclick=async()=>{
+  const text=n8nCheck.markdown(rows);
+  fallback.hidden=true;status.textContent='';
+  try{
+   await navigator.clipboard.writeText(text);
+   status.textContent='Markdown copied.';
+  }catch{
+   status.textContent='Clipboard unavailable. Copy the selected Markdown below.';
+   fallback.value=text;fallback.hidden=false;fallback.select();
+  }
+ };
+ bar.append(button,status,fallback);
+ return bar;
+}
 async function run(){
  const out=$('out');out.textContent='';
  try{list=list||(await (await fetch('verified.json')).json()).packages}catch(e){out.textContent='Could not load the verified list. Reload the page and try again.';return}
@@ -61,8 +75,8 @@ async function run(){
  if(!rows.length){out.textContent='No community nodes found. Package names start with n8n-nodes- or @scope/n8n-nodes-.';return}
  const bad=rows.filter(r=>r.status==='unverified'||r.status==='other-version').length;
  const p=document.createElement('p'),b=document.createElement('b');b.textContent=bad+' of '+rows.length+' not verified as installed';p.append(b);out.append(p);
- const t=document.createElement('table');for(const r of rows){const tr=document.createElement('tr'),[a,c]=say[r.status](r);cell(tr,r.name+(r.version?' '+r.version:''));cell(tr,a,r.status);cell(tr,c);t.append(tr)}
- const w=document.createElement('div');w.className='scroll';w.append(t);out.append(w)}
+ const t=document.createElement('table');for(const r of rows){const tr=document.createElement('tr'),[name,a,c]=n8nCheck.resultCells(r);cell(tr,name);cell(tr,a,r.status);cell(tr,c);t.append(tr)}
+ const w=document.createElement('div');w.className='scroll';w.append(t);out.append(w,copyButton(rows))}
 $('go').onclick=run;
 $('ex').onclick=()=>{$('in').value='n8n-nodes-evolution-api@1.0.4\n@elevenlabs/n8n-nodes-elevenlabs@0.2.4\nn8n-nodes-palatine-speech@1.2.1\nn8n-nodes-firecrawl@0.3.0';run()};
 const trs=[...$('t').rows];

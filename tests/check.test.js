@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert');
-const { parse, check } = require('../n3n/check.js');
+const { parse, check, markdown } = require('../n3n/check.js');
 
 const verified = {
   'n8n-nodes-a': { latest: '2.0.0', versions: ['1.0.0', '2.0.0'] },
@@ -32,4 +32,30 @@ test('statuses', () => {
 });
 test('suggests a verified package with the same name', () => {
   assert.deepStrictEqual(check({ name: 'n8n-nodes-tool', version: null }, verified).same, ['@vendor/n8n-nodes-tool']);
+});
+
+test('Markdown keeps the checked rows in order with versions and next steps', () => {
+  const rows = [
+    check({ name: 'n8n-nodes-tool', version: null }, verified),
+    check({ name: 'n8n-nodes-a', version: '2.1.0' }, verified),
+    check({ name: 'n8n-nodes-a', version: null }, verified),
+    check({ name: '@vendor/n8n-nodes-tool', version: '1.1.0' }, verified),
+  ];
+  const lines = markdown(rows).split('\n');
+  assert.equal(lines.length, 6);
+  assert.equal(lines[0], '| Package | Status | Next step |');
+  assert.equal(lines[1], '| --- | --- | --- |');
+  assert.ok(lines[2].startsWith('| n8n-nodes-tool | Not verified | '));
+  assert.ok(lines[2].includes('@vendor/n8n-nodes-tool'));
+  assert.ok(lines[3].includes('n8n-nodes-a 2.1.0 | This version is not verified'));
+  assert.ok(lines[3].includes('Latest verified version: 2.0.0.'));
+  assert.ok(lines[4].includes('n8n-nodes-a | Verified in some versions'));
+  assert.equal(lines[5], '| @vendor/n8n-nodes-tool 1.1.0 | Verified | Nothing to do. |');
+});
+
+test('Markdown escapes pipes and backslashes and keeps each row on one line', () => {
+  const row = { name: 'n8n-nodes-a|b\\c\r\nd', status: 'unknown-version', latest: '2|0\nnext' };
+  assert.deepStrictEqual(markdown([row]).split('\n').slice(2), [
+    '| n8n-nodes-a\\|b\\\\c d | Verified in some versions | Add the version to check it. Latest verified: 2\\|0 next. |',
+  ]);
 });
