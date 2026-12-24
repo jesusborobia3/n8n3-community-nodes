@@ -1,8 +1,8 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-24",
  "scenarios": {
   "before": {
-   "n8n": "2.50.14",
+   "n8n": "2.50.20",
    "packages": {
     "n8n-nodes-evolution-api": {
      "version": "1.0.4",
@@ -19,7 +19,7 @@
    }
   },
   "kept": {
-   "n8n": "3.6.5",
+   "n8n": "3.7.6",
    "packages": {
     "n8n-nodes-evolution-api": {
      "version": "1.0.4",
@@ -36,7 +36,7 @@
    }
   },
   "explicit": {
-   "n8n": "3.6.5",
+   "n8n": "3.7.6",
    "packages": {
     "n8n-nodes-evolution-api": {
      "version": "1.0.4",
@@ -53,7 +53,7 @@
    }
   },
   "lost": {
-   "n8n": "3.6.5",
+   "n8n": "3.7.6",
    "packages": {
     "n8n-nodes-evolution-api": {
      "version": "1.0.4",
