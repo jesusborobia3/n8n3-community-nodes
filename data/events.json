@@ -1,5 +1,233 @@
 [
  {
+  "date": "2026-12-24",
+  "package": "@dictamind/n8n-nodes-dictamind",
+  "type": "verified",
+  "version": "0.1.2"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "@imprime/n8n-nodes-imprime",
+  "type": "verified",
+  "version": "1.0.1"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "@infakt/n8n-nodes-infakt",
+  "type": "verified",
+  "version": "1.0.2"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "@openqr-io/n8n-nodes-openqr",
+  "type": "verified",
+  "version": "0.1.0"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "@papermill/n8n-nodes-papermill",
+  "type": "verified",
+  "version": "0.1.5"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "@parsebounce/n8n-nodes-parsebounce",
+  "type": "verified",
+  "version": "0.1.1"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "@skriptfabrik/n8n-nodes-moco",
+  "type": "verified",
+  "version": "0.8.2"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "@speechischeap/n8n-nodes-speechischeap",
+  "type": "verified",
+  "version": "1.0.0"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "@staticbox/n8n-nodes-staticbox",
+  "type": "verified",
+  "version": "0.2.2"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "@taskagi/n8n-nodes-taskagi",
+  "type": "verified",
+  "version": "0.2.0"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "@wabee/n8n-nodes-wabee",
+  "type": "verified",
+  "version": "0.1.0"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "@workadventure/n8n-nodes-workadventure",
+  "type": "verified",
+  "version": "1.0.1"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "@zlar/n8n-nodes-zlar-approver",
+  "type": "verified",
+  "version": "0.3.0"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "n8n-nodes-adploria",
+  "type": "verified",
+  "version": "0.1.4"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "n8n-nodes-citrel-reader",
+  "type": "verified",
+  "version": "0.2.0"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "n8n-nodes-crmzap",
+  "type": "verified",
+  "version": "0.1.2"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "n8n-nodes-decionis",
+  "type": "verified",
+  "version": "0.5.0"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "n8n-nodes-everyinfra",
+  "type": "verified",
+  "version": "0.1.2"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "n8n-nodes-fidz",
+  "type": "verified",
+  "version": "0.2.1"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "n8n-nodes-hourbun",
+  "type": "verified",
+  "version": "0.1.2"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "n8n-nodes-inittasks",
+  "type": "verified",
+  "version": "0.1.2"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "n8n-nodes-irlsend",
+  "type": "verified",
+  "version": "0.1.0"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "n8n-nodes-itsperfect",
+  "type": "verified",
+  "version": "0.2.0"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "n8n-nodes-leapter",
+  "type": "verified",
+  "version": "0.3.1"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "n8n-nodes-lucideseo",
+  "type": "verified",
+  "version": "1.0.1"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "n8n-nodes-lyrenth",
+  "type": "verified",
+  "version": "0.1.0"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "n8n-nodes-mexichat",
+  "type": "verified",
+  "version": "0.1.1"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "n8n-nodes-neocore",
+  "type": "verified",
+  "version": "0.1.1"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "n8n-nodes-ozon-seller",
+  "type": "verified",
+  "version": "0.2.0"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "n8n-nodes-pinheat",
+  "type": "verified",
+  "version": "0.1.2"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "n8n-nodes-polarion",
+  "type": "verified",
+  "version": "0.5.1"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "n8n-nodes-prerenderbuddy",
+  "type": "verified",
+  "version": "1.0.1"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "n8n-nodes-proxy-monster",
+  "type": "verified",
+  "version": "0.1.1"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "n8n-nodes-quicksop",
+  "type": "verified",
+  "version": "1.0.1"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "n8n-nodes-replier",
+  "type": "verified",
+  "version": "0.1.0"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "n8n-nodes-superskope",
+  "type": "verified",
+  "version": "0.1.1"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "n8n-nodes-suprsonic",
+  "type": "verified",
+  "version": "0.1.4"
+ },
+ {
+  "date": "2026-12-24",
+  "package": "n8n-nodes-zolt",
+  "type": "verified",
+  "version": "0.2.1"
+ },
+ {
   "date": "2026-12-21",
   "package": "@abstractapi/n8n-nodes-abstractapi",
   "type": "verified",
