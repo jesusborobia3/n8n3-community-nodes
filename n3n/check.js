@@ -30,7 +30,29 @@
     return { ...item, status: ok ? 'verified' : 'other-version', latest: entry.latest, versions: entry.versions };
   }
 
-  const api = { parse, check, base };
+  // Use the same labels and advice on the page and in the copied table.
+  const say = {
+    'verified': () => ['Verified', 'Nothing to do.'],
+    'other-version': (r) => ['This version is not verified', 'n8n 3 won’t reinstall it. Latest verified version: ' + r.latest + '.'],
+    'unknown-version': (r) => ['Verified in some versions', 'Add the version to check it. Latest verified: ' + r.latest + '.'],
+    'unverified': (r) => ['Not verified', 'Set N8N_UNVERIFIED_PACKAGES_ENABLED=true or replace it.' +
+      (r.same.length ? ' Verified package with the same name: ' + r.same.join(', ') + '. Its nodes are separate, so workflows must be edited.' : '')],
+  };
+
+  function resultCells(row) {
+    return [row.name + (row.version ? ' ' + row.version : ''), ...say[row.status](row)];
+  }
+
+  function markdown(rows) {
+    const escape = (text) => text.replace(/\\/g, '\\\\').replace(/\|/g, '\\|').replace(/[\r\n]+/g, ' ');
+    return [
+      '| Package | Status | Next step |',
+      '| --- | --- | --- |',
+      ...rows.map((row) => '| ' + resultCells(row).map(escape).join(' | ') + ' |'),
+    ].join('\n');
+  }
+
+  const api = { parse, check, base, resultCells, markdown };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.n8nCheck = api;
 })(typeof self !== 'undefined' ? self : this);
