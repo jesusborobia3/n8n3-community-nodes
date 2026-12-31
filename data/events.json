@@ -1,5 +1,599 @@
 [
  {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-anysearch",
+  "type": "removed",
+  "version": "1.3.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@aniwaffle/n8n-nodes-aniwaffle",
+  "type": "verified",
+  "version": "0.1.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@automatio-ai/n8n-nodes-automatio",
+  "type": "verified",
+  "version": "0.1.2"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@bananaflow/n8n-nodes-bananaflow",
+  "type": "verified",
+  "version": "0.1.2"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@coexapi/n8n-nodes-coexapi",
+  "type": "verified",
+  "version": "0.1.0"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@cripay/n8n-nodes-cripay",
+  "type": "verified",
+  "version": "1.0.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@ctxflow/n8n-nodes-observer",
+  "type": "verified",
+  "version": "0.8.0"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@eusend_dev/n8n-nodes-eusend",
+  "type": "verified",
+  "version": "0.1.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@filonite/n8n-nodes-filonite",
+  "type": "verified",
+  "version": "0.1.2"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@flightbyte/n8n-nodes-flightbyte",
+  "type": "verified",
+  "version": "1.0.0"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@foligrid/n8n-nodes-foligrid",
+  "type": "verified",
+  "version": "0.1.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@jobiba/n8n-nodes-jobiba",
+  "type": "verified",
+  "version": "0.2.0"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@legalisign/n8n-nodes-legalisign",
+  "type": "verified",
+  "version": "0.1.2"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@mailmanapi/n8n-nodes-mailmanapi",
+  "type": "verified",
+  "version": "0.1.3"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@qrvora/n8n-nodes-qrvora",
+  "type": "verified",
+  "version": "0.1.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@quran-ws/n8n-nodes-quran",
+  "type": "verified",
+  "version": "0.1.2"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@ravenoutreach/n8n-nodes-raven",
+  "type": "verified",
+  "version": "0.1.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@rpgmeet/n8n-nodes-rpgmeet",
+  "type": "verified",
+  "version": "0.1.2"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@sceneflux/n8n-nodes-sceneflux",
+  "type": "verified",
+  "version": "0.1.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@sendery/n8n-nodes-sendery",
+  "type": "verified",
+  "version": "0.2.0"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@sendpaperplane/n8n-nodes-paperplane",
+  "type": "verified",
+  "version": "1.0.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@shagerai/n8n-nodes-shager",
+  "type": "verified",
+  "version": "0.2.0"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@sharp-api/n8n-nodes-sharp-api",
+  "type": "verified",
+  "version": "0.1.2"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@sharpapi/n8n-nodes-bank-statement-parser",
+  "type": "verified",
+  "version": "1.0.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@sinehypernova-0718/n8n-nodes-pulumi",
+  "type": "verified",
+  "version": "0.1.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@singlefax/n8n-nodes-singlefax",
+  "type": "verified",
+  "version": "0.1.5"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@sparkray/n8n-nodes-sparkray",
+  "type": "verified",
+  "version": "0.2.2"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@spicyapi/n8n-nodes-spicyapi",
+  "type": "verified",
+  "version": "0.1.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@swara-ai/n8n-nodes-swara",
+  "type": "verified",
+  "version": "0.1.0"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@swarmhit/n8n-nodes-swarmhit",
+  "type": "verified",
+  "version": "0.1.4"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@ytapi/n8n-nodes-ytapi",
+  "type": "verified",
+  "version": "0.1.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "@zinn-digital/n8n-nodes-zinn-hub",
+  "type": "verified",
+  "version": "1.0.0"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-aamio",
+  "type": "verified",
+  "version": "0.1.5"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-adport",
+  "type": "verified",
+  "version": "0.1.2"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-adpulse-google-ads",
+  "type": "verified",
+  "version": "2.0.3"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-adpulse-linkedin-ads",
+  "type": "verified",
+  "version": "1.0.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-adpulse-linkedin-jobs",
+  "type": "verified",
+  "version": "1.0.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-ai-agents-marketplace",
+  "type": "verified",
+  "version": "0.1.5"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-apier",
+  "type": "verified",
+  "version": "0.1.0"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-applaunchflow",
+  "type": "verified",
+  "version": "0.1.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-artifactsend",
+  "type": "verified",
+  "version": "0.2.0"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-birchseek",
+  "type": "verified",
+  "version": "0.2.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-bizverify",
+  "type": "verified",
+  "version": "0.2.2"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-boringkit",
+  "type": "verified",
+  "version": "0.2.0"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-capvant",
+  "type": "verified",
+  "version": "1.0.0"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-chatagent",
+  "type": "verified",
+  "version": "2.0.0"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-convex-db",
+  "type": "verified",
+  "version": "0.1.2"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-crossly",
+  "type": "verified",
+  "version": "0.2.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-ctapi",
+  "type": "verified",
+  "version": "0.1.2"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-deepchart",
+  "type": "verified",
+  "version": "0.1.3"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-deploywizard",
+  "type": "verified",
+  "version": "0.1.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-domailfix",
+  "type": "verified",
+  "version": "1.0.0"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-filingsignal-sec-edgar",
+  "type": "verified",
+  "version": "2.0.2"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-findest",
+  "type": "verified",
+  "version": "0.1.2"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-genderrecognition",
+  "type": "verified",
+  "version": "0.1.2"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-gitdebt",
+  "type": "verified",
+  "version": "1.0.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-hearthis",
+  "type": "verified",
+  "version": "0.1.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-html2pdf-app",
+  "type": "verified",
+  "version": "0.1.0"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-imzala",
+  "type": "verified",
+  "version": "1.1.0"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-iprwise",
+  "type": "verified",
+  "version": "2.0.0"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-komently",
+  "type": "verified",
+  "version": "1.0.2"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-krokul",
+  "type": "verified",
+  "version": "0.1.0"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-lxmone",
+  "type": "verified",
+  "version": "0.1.4"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-maeve",
+  "type": "verified",
+  "version": "0.2.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-magic-heidi",
+  "type": "verified",
+  "version": "0.1.0"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-mailslurp",
+  "type": "verified",
+  "version": "0.3.0"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-mailvender",
+  "type": "verified",
+  "version": "0.1.0"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-nfe",
+  "type": "verified",
+  "version": "0.3.2"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-normapi",
+  "type": "verified",
+  "version": "0.1.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-onefeedapi",
+  "type": "verified",
+  "version": "0.1.6"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-orvado",
+  "type": "verified",
+  "version": "0.1.4"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-paidwork-ads",
+  "type": "verified",
+  "version": "1.1.0"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-postaluma",
+  "type": "verified",
+  "version": "0.1.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-printandmailcompany",
+  "type": "verified",
+  "version": "0.1.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-proxyzen",
+  "type": "verified",
+  "version": "0.1.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-qravate",
+  "type": "verified",
+  "version": "0.2.0"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-rapidoform",
+  "type": "verified",
+  "version": "0.1.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-renderly",
+  "type": "verified",
+  "version": "1.1.0"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-renidly",
+  "type": "verified",
+  "version": "0.2.2"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-rolesignal-ats-jobs",
+  "type": "verified",
+  "version": "2.0.2"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-savetodrives",
+  "type": "verified",
+  "version": "0.2.0"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-scredf",
+  "type": "verified",
+  "version": "0.1.3"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-sitebrief-enrichment",
+  "type": "verified",
+  "version": "2.0.2"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-stackscope-tech-pixels",
+  "type": "verified",
+  "version": "2.0.2"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-stayapi",
+  "type": "verified",
+  "version": "0.1.2"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-stentor",
+  "type": "verified",
+  "version": "0.1.4"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-superbed",
+  "type": "verified",
+  "version": "0.1.0"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-sweego",
+  "type": "verified",
+  "version": "0.1.3"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-tapline",
+  "type": "verified",
+  "version": "0.1.2"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-taricpulse",
+  "type": "verified",
+  "version": "1.0.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-tokenrhythm-jev",
+  "type": "verified",
+  "version": "0.3.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-toneclone",
+  "type": "verified",
+  "version": "1.1.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-trading-agent-data",
+  "type": "verified",
+  "version": "0.1.2"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-validvera",
+  "type": "verified",
+  "version": "0.1.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-wayfern",
+  "type": "verified",
+  "version": "0.1.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-whatsync",
+  "type": "verified",
+  "version": "0.1.3"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-whereisanything",
+  "type": "verified",
+  "version": "0.1.2"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-zulink",
+  "type": "verified",
+  "version": "0.2.1"
+ },
+ {
+  "date": "2026-12-31",
+  "package": "n8n-nodes-zuvosign",
+  "type": "verified",
+  "version": "0.1.0"
+ },
+ {
   "date": "2026-12-24",
   "package": "@dictamind/n8n-nodes-dictamind",
   "type": "verified",
